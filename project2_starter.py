@@ -276,7 +276,7 @@ class Rogue(Player):
         ex_dam=random.randrange(1,10)
         damage_tar=0
         if ex_dam<=3:
-            print("CIRITCAL HIT")
+            print("CRITICAL HIT")
             damage_tar=ex_dam+15
         else:
            damage_tar=ex_dam
